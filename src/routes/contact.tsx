@@ -178,14 +178,14 @@ function ContactInfo() {
       </a>
       <div className="relative h-[300px] overflow-hidden rounded-2xl bg-light-gray">
         <iframe
-          src=""
+          src="https://maps.google.com/maps?q=2763+Grand+Fir+Pl+SE%2C+Port+Orchard%2C+WA+98366&z=15&ie=UTF8&output=embed"
           title="Top Choice Health Services Location"
           className="h-full w-full"
           style={{ border: 0 }}
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
         />
-        <div className="pointer-events-none absolute inset-0 grid place-items-center text-muted-foreground">
-          Interactive Map — Coming Soon
-        </div>
       </div>
     </div>
   );
