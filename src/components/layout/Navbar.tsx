@@ -67,7 +67,7 @@ export function Navbar() {
             to="/contact"
             className="inline-flex items-center rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-navy-deep shadow-md transition-transform hover:scale-[1.03] hover:bg-gold/90"
           >
-            Schedule a Tour
+            Book Appointment
           </Link>
         </div>
 
@@ -105,7 +105,7 @@ export function Navbar() {
                 to="/contact"
                 className="block rounded-full bg-gold px-5 py-3 text-center text-sm font-semibold text-navy-deep"
               >
-                Schedule a Tour
+                Book Appointment
               </Link>
             </li>
           </ul>
