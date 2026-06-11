@@ -7,6 +7,7 @@ import { useEffect, useState } from "react";
 import { PageWrapper } from "@/components/layout/PageWrapper";
 import { FadeUp } from "@/components/ui/FadeUp";
 import { ServiceCard } from "@/components/ui/ServiceCard";
+import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { SITE } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
@@ -268,6 +269,64 @@ function Home() {
 
       {/* Testimonials */}
       <Testimonials />
+
+      {/* FAQ */}
+      <section className="bg-light-gray py-20 sm:py-24">
+        <div className="mx-auto max-w-4xl px-6">
+          <FadeUp className="text-center">
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.3em] text-gold">
+              Have Questions?
+            </p>
+            <h2 className="font-display text-4xl text-navy-deep sm:text-5xl">
+              Frequently Asked Questions
+            </h2>
+          </FadeUp>
+          <FadeUp delay={0.1} className="mt-12">
+            <Accordion type="single" collapsible className="space-y-4">
+              <AccordionItem value="faq-1" className="rounded-xl border border-border bg-white px-6 shadow-sm">
+                <AccordionTrigger className="text-base font-semibold text-navy-deep hover:no-underline">
+                  What is an Adult Family Home?
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">
+                  An Adult Family Home is a licensed residential home where a small number of adults (typically 2–6) receive personalized care in a family-style setting, as opposed to a large institutional facility.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="faq-2" className="rounded-xl border border-border bg-white px-6 shadow-sm">
+                <AccordionTrigger className="text-base font-semibold text-navy-deep hover:no-underline">
+                  What services do you provide?
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">
+                  We offer personal care, medication management, memory care support, mobility assistance, meal preparation, 24-hour supervision, companionship, and respite care.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="faq-3" className="rounded-xl border border-border bg-white px-6 shadow-sm">
+                <AccordionTrigger className="text-base font-semibold text-navy-deep hover:no-underline">
+                  How do I book an appointment?
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">
+                  You can call us at 360-443-2310, email info@topchoice-health.com, or fill out our contact form. We welcome family visits by appointment.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="faq-4" className="rounded-xl border border-border bg-white px-6 shadow-sm">
+                <AccordionTrigger className="text-base font-semibold text-navy-deep hover:no-underline">
+                  Can family members visit?
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">
+                  Absolutely. We encourage family involvement and welcome visits. We can discuss preferred visiting arrangements during your appointment.
+                </AccordionContent>
+              </AccordionItem>
+              <AccordionItem value="faq-5" className="rounded-xl border border-border bg-white px-6 shadow-sm">
+                <AccordionTrigger className="text-base font-semibold text-navy-deep hover:no-underline">
+                  What level of care do you provide?
+                </AccordionTrigger>
+                <AccordionContent className="text-muted-foreground">
+                  We provide comprehensive care for adults who need assistance with daily living activities, including personal care, medication management, memory care support, and 24-hour supervision. We work with each resident and their family to develop a personalized care plan that meets their specific needs and comfort level.
+                </AccordionContent>
+              </AccordionItem>
+            </Accordion>
+          </FadeUp>
+        </div>
+      </section>
     </PageWrapper>
   );
 }
