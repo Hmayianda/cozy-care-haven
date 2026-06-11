@@ -164,7 +164,7 @@ function Home() {
 
       {/* About preview */}
       <section className="py-20 sm:py-24">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-2 lg:items-center">
+        <div className="mx-auto max-w-4xl px-6 text-center">
           <FadeUp>
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.3em] text-gold">
               About Us
@@ -172,7 +172,7 @@ function Home() {
             <h2 className="font-display text-4xl text-navy-deep sm:text-5xl">
               Why Families Choose Top Choice
             </h2>
-            <p className="mt-6 border-l-4 border-gold pl-5 text-base leading-relaxed text-muted-foreground">
+            <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
               At Top Choice Health Services LLC, we understand that choosing care for a loved
               one is one of life's most important decisions. Our mission is to provide
               exceptional care in a warm family setting where residents receive individualized
@@ -184,16 +184,6 @@ function Home() {
             >
               Learn More About Us <ArrowRight size={16} className="text-gold" />
             </Link>
-          </FadeUp>
-          <FadeUp delay={0.2}>
-            <div className="relative rounded-2xl border-4 border-gold bg-gradient-to-br from-navy to-healthcare-blue p-1 shadow-xl">
-              <div className="aspect-[4/5] rounded-xl bg-gradient-to-br from-navy-deep via-navy to-healthcare-blue">
-                <img src="" alt="Our caring team" className="h-full w-full rounded-xl object-cover opacity-0" />
-              </div>
-              <div className="absolute bottom-4 left-4 rounded-lg bg-white/95 px-4 py-2 shadow-md">
-                <p className="font-display text-sm font-semibold text-navy-deep">Our Caring Team</p>
-              </div>
-            </div>
           </FadeUp>
         </div>
       </section>
