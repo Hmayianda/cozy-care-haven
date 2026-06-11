@@ -35,11 +35,6 @@ const values = [
   { icon: Home, title: "Family", desc: "A true sense of home and belonging." },
 ];
 
-const team = [
-  { name: "Owner & Administrator", role: "Adult Family Home Administrator", bio: "Leads our care home with decades of experience in compassionate elder care." },
-  { name: "Lead Caregiver", role: "Senior Caregiver", bio: "Specializes in personal care, mobility assistance, and memory support." },
-  { name: "Care Coordinator", role: "Care Coordinator", bio: "Works closely with families to design individualized care plans." },
-];
 
 function About() {
   return (
@@ -135,34 +130,6 @@ function About() {
         </div>
       </section>
 
-      <section className="bg-light-gray py-20 sm:py-24">
-        <div className="mx-auto max-w-6xl px-6">
-          <FadeUp className="text-center">
-            <h2 className="font-display text-4xl text-navy-deep sm:text-5xl">Our Caring Team</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
-              Dedicated professionals who make our home feel like your home.
-            </p>
-          </FadeUp>
-          <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {team.map((m, i) => (
-              <FadeUp key={m.name} delay={i * 0.1}>
-                <article className="overflow-hidden rounded-2xl bg-white shadow-md">
-                  <div className="aspect-square bg-gradient-to-br from-navy-deep via-navy to-healthcare-blue">
-                    <img src="" alt={m.name} className="h-full w-full object-cover opacity-0" />
-                  </div>
-                  <div className="p-6">
-                    <h3 className="font-display text-xl text-navy-deep">{m.name}</h3>
-                    <p className="mt-1 text-sm font-semibold uppercase tracking-wide text-gold">
-                      {m.role}
-                    </p>
-                    <p className="mt-3 text-sm text-muted-foreground">{m.bio}</p>
-                  </div>
-                </article>
-              </FadeUp>
-            ))}
-          </div>
-        </div>
-      </section>
     </PageWrapper>
   );
 }
