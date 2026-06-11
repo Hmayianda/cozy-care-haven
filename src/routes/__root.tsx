@@ -81,6 +81,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "Top Choice Health Services LLC" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:title", content: "Top Choice Health Services LLC | Adult Family Home | Port Orchard, WA" },
+      { name: "twitter:title", content: "Top Choice Health Services LLC | Adult Family Home | Port Orchard, WA" },
+      { name: "description", content: "A healthcare website for Top Choice Health Services LLC, offering adult family home care." },
+      { property: "og:description", content: "A healthcare website for Top Choice Health Services LLC, offering adult family home care." },
+      { name: "twitter:description", content: "A healthcare website for Top Choice Health Services LLC, offering adult family home care." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/29fc4215-2b5f-4fd0-9247-5a03eb5e14e0/id-preview-7e470de6--4497266a-d6e1-4004-b066-d7580f5d54d1.lovable.app-1781158830579.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/29fc4215-2b5f-4fd0-9247-5a03eb5e14e0/id-preview-7e470de6--4497266a-d6e1-4004-b066-d7580f5d54d1.lovable.app-1781158830579.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
