@@ -46,7 +46,7 @@ function About() {
       />
 
       <section className="py-20 sm:py-24">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-2 lg:items-center">
+        <div className="mx-auto max-w-3xl px-6 text-center">
           <FadeUp>
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.3em] text-gold">
               Our Mission
@@ -54,7 +54,7 @@ function About() {
             <h2 className="font-display text-4xl text-navy-deep sm:text-5xl">
               More Than a Care Home — A Family
             </h2>
-            <div className="mt-6 space-y-5 border-l-4 border-gold pl-5 text-muted-foreground">
+            <div className="mt-6 space-y-5 border-l-4 border-gold pl-5 text-left text-muted-foreground">
               <p>
                 At Top Choice Health Services LLC, every decision we make is guided by one
                 principle: treat every resident the way we would want our own loved ones to be
@@ -67,13 +67,6 @@ function About() {
                 connection, and that a resident's happiness and wellbeing are just as
                 important as their physical health.
               </p>
-            </div>
-          </FadeUp>
-          <FadeUp delay={0.2}>
-            <div className="rounded-2xl border-4 border-gold bg-gradient-to-br from-navy to-healthcare-blue p-1 shadow-xl">
-              <div className="aspect-[4/5] rounded-xl bg-gradient-to-br from-navy-deep via-navy to-healthcare-blue">
-                <img src="" alt="A home built on care" className="h-full w-full rounded-xl object-cover opacity-0" />
-              </div>
             </div>
           </FadeUp>
         </div>
