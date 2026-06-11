@@ -159,7 +159,7 @@ function OurHome() {
               to="/contact"
               className="mt-8 inline-flex items-center rounded-full bg-gold px-8 py-4 text-base font-semibold text-navy-deep shadow-lg transition-transform hover:scale-[1.03]"
             >
-              Schedule a Tour
+              Book Appointment
             </Link>
           </FadeUp>
         </div>
